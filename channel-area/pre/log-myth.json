@@ -1,0 +1,23 @@
+{
+ "at": "2026-11-30T10:10:59.927Z",
+ "log": [
+  {
+   "race": "myth",
+   "h": 0,
+   "s": 70,
+   "note": "Finer routes in 49.9 s. Times: first routes 3.1 s, standard 17.5 s, finer 67.4 s. The faint line is the standard route. "
+  },
+  {
+   "race": "myth",
+   "h": 1,
+   "s": 132,
+   "note": "Finer routes in 47.7 s. Times: first routes 1.9 s, standard 13.8 s, finer 61.6 s. The faint line is the standard route. "
+  },
+  {
+   "race": "myth",
+   "h": 2,
+   "s": 189,
+   "note": "Finer routes in 45.4 s. Also worth knowing: in AROME HD wind, the GFS route is 4.5 min faster than AROME HD’s own route."
+  }
+ ]
+}

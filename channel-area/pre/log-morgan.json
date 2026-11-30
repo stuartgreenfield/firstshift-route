@@ -1,0 +1,23 @@
+{
+ "at": "2026-11-30T10:10:14.656Z",
+ "log": [
+  {
+   "race": "morgan",
+   "h": 0,
+   "s": 60,
+   "note": "Finer routes in 41.7 s. Also worth knowing: in GFS wind, the AROME HD route is 3.0 min faster than GFS’s own route; in I"
+  },
+  {
+   "race": "morgan",
+   "h": 1,
+   "s": 110,
+   "note": "Finer routes in 38.5 s. Also worth knowing: in GFS wind, the AROME HD route is 3.8 min faster than GFS’s own route. Gaps"
+  },
+  {
+   "race": "morgan",
+   "h": 2,
+   "s": 156,
+   "note": "Finer routes in 36.0 s. Also worth knowing: in AROME HD wind, the GFS route is 5.2 min faster than AROME HD’s own route."
+  }
+ ]
+}

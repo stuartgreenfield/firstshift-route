@@ -1,0 +1,41 @@
+{
+ "at": "2026-11-30T10:22:22.511Z",
+ "log": [
+  {
+   "race": "celtic-area",
+   "h": 0,
+   "s": 147,
+   "note": "Finer routes in 76.7 s. Times: first routes 13.5 s, standard 66.3 s, finer 143.1 s. The faint line is the standard route"
+  },
+  {
+   "race": "celtic-area",
+   "h": 1,
+   "s": 290,
+   "note": "Finer routes in 77.1 s. Times: first routes 10.1 s, standard 64.7 s, finer 141.8 s. The faint line is the standard route"
+  },
+  {
+   "race": "celtic-area",
+   "h": 2,
+   "s": 431,
+   "note": "Finer routes in 77.2 s. Times: first routes 9.9 s, standard 63.3 s, finer 140.6 s. The faint line is the standard route."
+  },
+  {
+   "race": "celtic-area",
+   "h": 3,
+   "s": 571,
+   "note": "Finer routes in 77.1 s. Times: first routes 9.0 s, standard 61.6 s, finer 138.7 s. The faint line is the standard route."
+  },
+  {
+   "race": "celtic-area",
+   "h": 4,
+   "s": 717,
+   "note": "Finer routes in 79.8 s. Times: first routes 9.3 s, standard 64.5 s, finer 144.4 s. The faint line is the standard route."
+  },
+  {
+   "race": "celtic-area",
+   "h": 5,
+   "s": 862,
+   "note": "Finer routes in 82.3 s. Times: first routes 9.5 s, standard 61.6 s, finer 144.0 s. The faint line is the standard route."
+  }
+ ]
+}

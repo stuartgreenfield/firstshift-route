@@ -1,0 +1,17 @@
+{
+ "at": "2026-11-30T10:19:48.978Z",
+ "log": [
+  {
+   "race": "fastnet",
+   "h": 4,
+   "s": 486,
+   "note": "Finer routes in 177.6 s. Times: first routes 9.0 s, standard 55.8 s, finer 233.5 s. The faint line is the standard route"
+  },
+  {
+   "race": "fastnet",
+   "h": 5,
+   "s": 725,
+   "note": "Finer routes in 181.1 s. Times: first routes 9.2 s, standard 56.2 s, finer 237.4 s. The faint line is the standard route"
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "at": "2026-11-30T10:10:18.151Z",
+ "log": [
+  {
+   "race": "cherbourg",
+   "h": 0,
+   "s": 58,
+   "note": "Finer routes in 41.2 s. Times: first routes 2.6 s, standard 13.8 s, finer 55.1 s. The faint line is the standard route. "
+  },
+  {
+   "race": "cherbourg",
+   "h": 1,
+   "s": 106,
+   "note": "Finer routes in 37.7 s. Times: first routes 1.6 s, standard 10.5 s, finer 48.2 s. The faint line is the standard route. "
+  },
+  {
+   "race": "cherbourg",
+   "h": 2,
+   "s": 152,
+   "note": "Finer routes in 35.7 s. Times: first routes 1.4 s, standard 9.6 s, finer 45.4 s. The faint line is the standard route. F"
+  }
+ ]
+}
